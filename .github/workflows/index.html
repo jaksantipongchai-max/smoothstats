@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmoothStats — Football Predictions & Stats</title>
+  <style>
+    :root {
+      --bg: #f1f4f1;
+      --card: #ffffff;
+      --header: #14532d;
+      --header-dark: #0e3d21;
+      --accent: #16a34a;
+      --border: #d7e0d7;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --win: #16a34a;
+      --draw: #d97706;
+      --loss: #dc2626;
+      --row-alt: #f8faf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); font-size: 13px; }
+
+    header {
+      background: linear-gradient(135deg, var(--header), var(--header-dark));
+      color: #fff;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .brand { font-size: 18px; font-weight: 800; letter-spacing: 0.4px; }
+    .brand span { color: #86efac; }
+    .meta { font-size: 11px; opacity: 0.9; }
+
+    .container { max-width: 1150px; margin: 14px auto; padding: 0 12px; }
+
+    .toolbar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tab {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 12px;
+    }
+    .tab.active { background: var(--header); color: #fff; border-color: var(--header); }
+    .search-input {
+      margin-left: auto;
+      padding: 6px 10px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-size: 12px;
+      min-width: 200px;
+    }
+
+    .league-block {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+    .league-header {
+      background: #e5ece5;
+      color: #14532d;
+      font-weight: 700;
+      padding: 7px 12px;
+      font-size: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 7px 8px; text-align: center; border-bottom: 1px solid #eef2ee; }
+    th { font-size: 11px; color: var(--muted); background: #fafcfa; font-weight: 600; }
+    tr:nth-child(even) td { background: var(--row-alt); }
+    tr:last-child td { border-bottom: none; }
+    td.teams { text-align: left; font-weight: 600; min-width: 200px; }
+    td.time { color: var(--muted); white-space: nowrap; width: 62px; }
+
+    .form { display: inline-flex; gap: 2px; justify-content: center; }
+    .pill {
+      display: inline-block;
+      width: 15px; height: 15px; line-height: 15px;
+      font-size: 9px; font-weight: 700; color: #fff;
+      border-radius: 2px; text-align: center;
+    }
+    .W { background: var(--win); }
+    .D { background: var(--draw); }
+    .L { background: var(--loss); }
+
+    .pick-badge {
+      display: inline-block;
+      padding: 3px 7px;
+      border-radius: 3px;
+      font-weight: 800;
+      font-size: 11px;
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+    }
+    .odds { font-variant-numeric: tabular-nums; color: #374151; }
+    .prob-high { font-weight: 700; color: #166534; }
+    .empty { padding: 30px; text-align: center; color: var(--muted); background: #fff; border: 1px solid var(--border); border-radius: 6px; }
+    .status-note { font-size: 11px; color: var(--muted); margin-bottom: 8px; }
+    @media (max-width: 720px) {
+      .hide-sm { display: none; }
+      .search-input { margin-left: 0; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Smooth<span>Stats</span></div>
+    <div class="meta" id="updatedAt">Loading match data...</div>
+  </header>
+
+  <div class="container">
+    <div class="toolbar">
+      <div class="tabs">
+        <button class="tab active" data-tab="all">All Matches</button>
+        <button class="tab" data-tab="best">Best Bets</button>
+        <button class="tab" data-tab="btts">BTTS</button>
+        <button class="tab" data-tab="over25">Over 2.5</button>
+      </div>
+      <input class="search-input" id="searchInput" type="text" placeholder="Search team or league..." />
+    </div>
+
+    <div class="status-note" id="statusNote"></div>
+    <div id="content"></div>
+  </div>
+
+  <script>
+    const SAMPLE_DATA = {
+      updated_at: "Sample preview (waiting for matches.json)",
+      matches: [
+        {
+          league: "England - Premier League",
+          kickoff: "2026-12-19T22:00:00+07:00",
+          status: "NS",
+          home: "Arsenal",
+          away: "Everton",
+          form_home: "WWWDW",
+          form_away: "DLWLW",
+          probs: { prob_1: 68.4, prob_x: 19.2, prob_2: 12.4, prob_btts: 44.1, prob_over25: 56.8 },
+          odds: { "1": 1.38, "X": 4.90, "2": 8.50, "O2.5": 1.72, "BTTS": 2.10 },
+          pick: "1"
+        },
+        {
+          league: "Italy - Serie A",
+          kickoff: "2026-12-20T00:00:00+07:00",
+          status: "NS",
+          home: "Inter Milan",
+          away: "Lazio",
+          form_home: "WWWWW",
+          form_away: "WWLWD",
+          probs: { prob_1: 58.2, prob_x: 23.5, prob_2: 18.3, prob_btts: 58.9, prob_over25: 61.2 },
+          odds: { "1": 1.62, "X": 4.00, "2": 5.20, "O2.5": 1.75, "BTTS": 1.78 },
+          pick: "1"
+        }
+      ]
+    };
+
+    let allMatches = [];
+    let currentTab = "all";
+
+    function formatTime(iso) {
+      if (!iso) return "--:--";
+      const d = new Date(iso);
+      return isNaN(d) ? iso.slice(11, 16) : d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", hour12: false });
+    }
+
+    function renderForm(str) {
+      if (!str) return '<span style="color:#9ca3af">-</span>';
+      return '<span class="form">' + str.split("").map(c => {
+        const cls = (c === "W" || c === "D" || c === "L") ? c : "";
+        return `<span class="pill ${cls}">${c}</span>`;
+      }).join("") + '</span>';
+    }
+
+    function fmtOdd(v) {
+      return (v !== null && v !== undefined) ? Number(v).toFixed(2) : "-";
+    }
+
+    function render() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      let list = allMatches.filter(m => {
+        const text = `${m.league} ${m.home} ${m.away}`.toLowerCase();
+        if (q && !text.includes(q)) return false;
+        const p = m.probs || {};
+        if (currentTab === "best") return (p.prob_1 >= 55 || p.prob_2 >= 50 || m.pick === "1X" || m.pick === "X2");
+        if (currentTab === "btts") return (p.prob_btts || 0) >= 55;
+        if (currentTab === "over25") return (p.prob_over25 || 0) >= 55;
+        return true;
+      });
+
+      const container = document.getElementById("content");
+      if (!list.length) {
+        container.innerHTML = `<div class="empty">No matches match your filter right now.</div>`;
+        return;
+      }
+
+      const grouped = {};
+      list.forEach(m => {
+        const key = m.league || "Other";
+        if (!grouped[key]) grouped[key] = [];
+        grouped[key].push(m);
+      });
+
+      container.innerHTML = Object.entries(grouped).map(([league, matches]) => `
+        <div class="league-block">
+          <div class="league-header">${league} (${matches.length})</div>
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th style="text-align:left">Match</th>
+                <th class="hide-sm">Form (H)</th>
+                <th class="hide-sm">Form (A)</th>
+                <th>1%</th>
+                <th>X%</th>
+                <th>2%</th>
+                <th class="hide-sm">BTTS%</th>
+                <th class="hide-sm">O2.5%</th>
+                <th>Pick</th>
+                <th class="hide-sm">Odds (1/X/2)</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${matches.map(m => {
+                const p = m.probs || {};
+                const o = m.odds || {};
+                const score = (m.goals_home !== null && m.goals_home !== undefined && m.goals_away !== null && m.goals_away !== undefined)
+                  ? ` <span style="color:#16a34a">[${m.goals_home}-${m.goals_away}]</span>` : "";
+                return `
+                  <tr>
+                    <td class="time">${formatTime(m.kickoff)}</td>
+                    <td class="teams">${m.home} vs ${m.away}${score}</td>
+                    <td class="hide-sm">${renderForm(m.form_home)}</td>
+                    <td class="hide-sm">${renderForm(m.form_away)}</td>
+                    <td class="${(p.prob_1 >= 55) ? 'prob-high' : ''}">${p.prob_1 ?? "-"}</td>
+                    <td>${p.prob_x ?? "-"}</td>
+                    <td class="${(p.prob_2 >= 50) ? 'prob-high' : ''}">${p.prob_2 ?? "-"}</td>
+                    <td class="hide-sm ${p.prob_btts >= 55 ? 'prob-high' : ''}">${p.prob_btts ?? "-"}</td>
+                    <td class="hide-sm ${p.prob_over25 >= 55 ? 'prob-high' : ''}">${p.prob_over25 ?? "-"}</td>
+                    <td><span class="pick-badge">${m.pick || "-"}</span></td>
+                    <td class="hide-sm odds">${fmtOdd(o["1"])} / ${fmtOdd(o["X"])} / ${fmtOdd(o["2"])}</td>
+                  </tr>
+                `;
+              }).join("")}
+            </tbody>
+          </table>
+        </div>
+      `).join("");
+    }
+
+    async function loadData() {
+      try {
+        const res = await fetch("./matches.json?t=" + Date.now());
+        if (!res.ok) throw new Error("matches.json not found yet");
+        const data = await res.json();
+        allMatches = data.matches || [];
+        document.getElementById("updatedAt").textContent = "Updated: " + (data.updated_at || "Recently");
+        document.getElementById("statusNote").textContent = `Showing ${allMatches.length} fixtures from live API-Football data.`;
+      } catch (err) {
+        allMatches = SAMPLE_DATA.matches;
+        document.getElementById("updatedAt").textContent = SAMPLE_DATA.updated_at;
+        document.getElementById("statusNote").textContent = "Showing sample preview matches until your first GitHub Action creates matches.json.";
+      }
+      render();
+    }
+
+    document.querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentTab = btn.dataset.tab;
+        render();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", render);
+    loadData();
+  </script>
+</body>
+</html>
