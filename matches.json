@@ -1,0 +1,1022 @@
+{
+  "updated_at": "2026-12-19 23:12 +07",
+  "date": "2026-12-19",
+  "count": 35,
+  "matches": [
+    {
+      "id": 1584502,
+      "league_id": 203,
+      "league": "Turkey - Süper Lig",
+      "kickoff": "2026-12-19T00:00:00+07:00",
+      "status": "FT",
+      "home": "Amed",
+      "away": "Göztepe",
+      "goals_home": 3,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1584507,
+      "league_id": 203,
+      "league": "Turkey - Süper Lig",
+      "kickoff": "2026-12-19T00:00:00+07:00",
+      "status": "FT",
+      "home": "Kasımpaşa",
+      "away": "Fenerbahçe",
+      "goals_home": 0,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1550241,
+      "league_id": 135,
+      "league": "Italy - Serie A",
+      "kickoff": "2026-12-19T00:30:00+07:00",
+      "status": "FT",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "goals_home": 2,
+      "goals_away": 6,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1552268,
+      "league_id": 88,
+      "league": "Netherlands - Eredivisie",
+      "kickoff": "2026-12-19T02:00:00+07:00",
+      "status": "FT",
+      "home": "Telstar",
+      "away": "Willem II",
+      "goals_home": 2,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1575257,
+      "league_id": 78,
+      "league": "Germany - Bundesliga",
+      "kickoff": "2026-12-19T02:30:00+07:00",
+      "status": "FT",
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "goals_home": 2,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1550243,
+      "league_id": 135,
+      "league": "Italy - Serie A",
+      "kickoff": "2026-12-19T02:45:00+07:00",
+      "status": "FT",
+      "home": "Lecce",
+      "away": "Inter",
+      "goals_home": 1,
+      "goals_away": 5,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563345,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T03:00:00+07:00",
+      "status": "FT",
+      "home": "West Brom",
+      "away": "Sheffield Utd",
+      "goals_home": 2,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1584508,
+      "league_id": 203,
+      "league": "Turkey - Süper Lig",
+      "kickoff": "2026-12-19T17:30:00+07:00",
+      "status": "FT",
+      "home": "Konyaspor",
+      "away": "Eyüpspor",
+      "goals_home": 1,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1557519,
+      "league_id": 39,
+      "league": "England - Premier League",
+      "kickoff": "2026-12-19T19:30:00+07:00",
+      "status": "FT",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "goals_home": 1,
+      "goals_away": 4,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563335,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T19:30:00+07:00",
+      "status": "FT",
+      "home": "Birmingham",
+      "away": "West Ham",
+      "goals_home": 0,
+      "goals_away": 2,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563336,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T19:30:00+07:00",
+      "status": "FT",
+      "home": "Bristol City",
+      "away": "Cardiff",
+      "goals_home": 1,
+      "goals_away": 4,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563340,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T19:30:00+07:00",
+      "status": "FT",
+      "home": "Millwall",
+      "away": "Charlton",
+      "goals_home": 1,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563343,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T19:30:00+07:00",
+      "status": "FT",
+      "home": "Swansea",
+      "away": "Preston",
+      "goals_home": 1,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563344,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T19:30:00+07:00",
+      "status": "FT",
+      "home": "Watford",
+      "away": "Bolton",
+      "goals_home": 3,
+      "goals_away": 2,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1570078,
+      "league_id": 141,
+      "league": "Spain - Segunda División",
+      "kickoff": "2026-12-19T20:00:00+07:00",
+      "status": "FT",
+      "home": "Sabadell",
+      "away": "Las Palmas",
+      "goals_home": 2,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1570501,
+      "league_id": 140,
+      "league": "Spain - La Liga",
+      "kickoff": "2026-12-19T20:00:00+07:00",
+      "status": "FT",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "goals_home": 4,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1584503,
+      "league_id": 203,
+      "league": "Turkey - Süper Lig",
+      "kickoff": "2026-12-19T20:00:00+07:00",
+      "status": "FT",
+      "home": "Başakşehir",
+      "away": "Erzurumspor FK",
+      "goals_home": 1,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1550244,
+      "league_id": 135,
+      "league": "Italy - Serie A",
+      "kickoff": "2026-12-19T21:00:00+07:00",
+      "status": "FT",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "goals_home": 4,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1575259,
+      "league_id": 78,
+      "league": "Germany - Bundesliga",
+      "kickoff": "2026-12-19T21:30:00+07:00",
+      "status": "2H",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "goals_home": 1,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1575261,
+      "league_id": 78,
+      "league": "Germany - Bundesliga",
+      "kickoff": "2026-12-19T21:30:00+07:00",
+      "status": "2H",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "goals_home": 3,
+      "goals_away": 2,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1575264,
+      "league_id": 78,
+      "league": "Germany - Bundesliga",
+      "kickoff": "2026-12-19T21:30:00+07:00",
+      "status": "2H",
+      "home": "SV Elversberg",
+      "away": "Hamburger SV",
+      "goals_home": 1,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1575265,
+      "league_id": 78,
+      "league": "Germany - Bundesliga",
+      "kickoff": "2026-12-19T21:30:00+07:00",
+      "status": "2H",
+      "home": "FSV Mainz 05",
+      "away": "1. FC Köln",
+      "goals_home": 2,
+      "goals_away": 2,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1557518,
+      "league_id": 39,
+      "league": "England - Premier League",
+      "kickoff": "2026-12-19T22:00:00+07:00",
+      "status": "2H",
+      "home": "Bournemouth",
+      "away": "Coventry",
+      "goals_home": 1,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1557522,
+      "league_id": 39,
+      "league": "England - Premier League",
+      "kickoff": "2026-12-19T22:00:00+07:00",
+      "status": "2H",
+      "home": "Leeds",
+      "away": "Fulham",
+      "goals_home": 0,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1557524,
+      "league_id": 39,
+      "league": "England - Premier League",
+      "kickoff": "2026-12-19T22:00:00+07:00",
+      "status": "2H",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "goals_home": 1,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563337,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T22:00:00+07:00",
+      "status": "2H",
+      "home": "Burnley",
+      "away": "Stoke City",
+      "goals_home": 1,
+      "goals_away": 2,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563338,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T22:00:00+07:00",
+      "status": "2H",
+      "home": "Derby",
+      "away": "Lincoln",
+      "goals_home": 0,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563339,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T22:00:00+07:00",
+      "status": "2H",
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "goals_home": 0,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563341,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T22:00:00+07:00",
+      "status": "2H",
+      "home": "Norwich",
+      "away": "Wolves",
+      "goals_home": 1,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563342,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T22:00:00+07:00",
+      "status": "2H",
+      "home": "Southampton",
+      "away": "Blackburn",
+      "goals_home": 2,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1563346,
+      "league_id": 40,
+      "league": "England - Championship",
+      "kickoff": "2026-12-19T22:00:00+07:00",
+      "status": "2H",
+      "home": "Wrexham",
+      "away": "QPR",
+      "goals_home": 0,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1570075,
+      "league_id": 141,
+      "league": "Spain - Segunda División",
+      "kickoff": "2026-12-19T22:15:00+07:00",
+      "status": "HT",
+      "home": "AD Ceuta FC",
+      "away": "Eibar",
+      "goals_home": 0,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1570502,
+      "league_id": 140,
+      "league": "Spain - La Liga",
+      "kickoff": "2026-12-19T22:15:00+07:00",
+      "status": "HT",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "goals_home": 0,
+      "goals_away": 2,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1552262,
+      "league_id": 88,
+      "league": "Netherlands - Eredivisie",
+      "kickoff": "2026-12-19T22:30:00+07:00",
+      "status": "1H",
+      "home": "Excelsior",
+      "away": "AZ Alkmaar",
+      "goals_home": 1,
+      "goals_away": 1,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    },
+    {
+      "id": 1584505,
+      "league_id": 203,
+      "league": "Turkey - Süper Lig",
+      "kickoff": "2026-12-19T23:00:00+07:00",
+      "status": "1H",
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "goals_home": 1,
+      "goals_away": 0,
+      "form_home": "",
+      "form_away": "",
+      "odds": {
+        "1": null,
+        "X": null,
+        "2": null,
+        "O2.5": null,
+        "BTTS": null
+      },
+      "probs": {
+        "prob_1": 33.3,
+        "prob_x": 33.3,
+        "prob_2": 33.3,
+        "prob_btts": 50.0,
+        "prob_over25": 50.0
+      },
+      "pick": "-",
+      "advice": ""
+    }
+  ]
+}
