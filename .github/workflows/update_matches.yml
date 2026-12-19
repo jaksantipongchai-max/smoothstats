@@ -1,0 +1,41 @@
+name: Update Football Data
+
+on:
+  schedule:
+    # Times are in UTC (Bangkok = UTC+7)
+    # 01:00 UTC = 08:00 +07
+    # 07:00 UTC = 14:00 +07
+    # 12:00 UTC = 19:00 +07
+    # 16:00 UTC = 23:00 +07
+    - cron: "0 1,7,12,16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests tzdata
+
+      - name: Fetch fixtures & calculate probabilities
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python fetch_matches.py
+
+      - name: Commit updated matches.json
+        run: |
+          git config user.name "smoothstats-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add matches.json
+          git diff --cached --quiet || (git commit -m "Update matches.json" && git push)
